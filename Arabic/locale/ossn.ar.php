@@ -15,7 +15,7 @@ ossn_register_languages('ar', array(
 	 'create:account' => 'تكوين حساب', 
 	 'its:free' => 'إنه مجاني وسيكون دائما', 
 	 'copyright' => '& حقوق الطبع ؛ COPYRIGHT', 
-	 'powered' => 'تم تشغيله بواسطة شبكة الاتصال الاجتماعية الرئيسية المفتوحة.', 
+	 'powered' => 'Powered by the Open Source Social Network.',
 	 'name' => 'الاسم', 
 	 'birthdate' => 'تاريخ الميلاد', 
 	 'first:name' => 'الاسم الأول', 
@@ -434,4 +434,6 @@ ossn_register_languages('ar', array(
 	 'za' => 'زانغ', 
 	 'zh' => 'صينية', 
 	 'zu' => 'زولو', 
+
+    'gender:other' => 'آخر',
 ));

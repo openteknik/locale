@@ -42,5 +42,7 @@ ossn_register_languages('ar', array(
 	 'poll:yes' => 'نعم.', 
 	 'poll:no' => 'لا', 
 	 'polls:error:atleast2' => '! البوليس) في حاجة إلى خيارين على الأقل)', 
-	 'polls:error:duplicate:options' => 'يجب أن تكون اختيارات الاقتراع متفردة !', 
+	 'polls:error:duplicate:options' => 'يجب أن تكون اختيارات الاقتراع متفردة !', 
+    'polls:my' => 'استطلاعاتي',
+    'polls:list' => 'قوائم الاستطلاع',
 ));

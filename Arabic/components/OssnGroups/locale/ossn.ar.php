@@ -51,5 +51,6 @@ ossn_register_languages('ar', array(
 	 'group:delete:fail' => 'لا يمكن حذف المجموعة', 
 	 'group:delete:cover' => 'حذف الغطاء', 
 	 'group:delete:cover:error' => 'حدث خطأ أثناء حذف صورة الغطاء', 
-	 'group:delete:cover:success' => 'تم حذف صورة الغطاء بنجاح', 
+	 'group:delete:cover:success' => 'تم حذف صورة الغطاء بنجاح', 
+    'group:my' => 'مجموعاتي',
 ));

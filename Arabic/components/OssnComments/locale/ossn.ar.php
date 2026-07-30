@@ -14,5 +14,7 @@ ossn_register_languages('ar', array(
 	 'comment:comment' => 'تعقيب', 
 	 'comment:view:all' => 'مشاهدة كل التعقيبات', 
 	 'comment:edit:success' => 'تم تحرير التعقيب بنجاح', 
-	 'comment:edit:failed' => 'لا يمكن تحرير التعقيب الخاص بك', 
+	 'comment:edit:failed' => 'لا يمكن تحرير التعقيب الخاص بك', 
+    'comment:stat:comment' => '%s <span>تعليق</span>',
+    'comment:stat:comments' => '%s <span>تعليقات</span>',
 ));

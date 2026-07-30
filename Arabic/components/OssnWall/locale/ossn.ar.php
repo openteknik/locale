@@ -23,5 +23,6 @@ ossn_register_languages('ar', array(
 	 'ossn:wall:allsite:posts' => 'جميع وظائف الموقع', 
 	 'ossn:wall:friends:posts' => 'وظائف الأصدقاء فقط', 
 	 'ossn:wall:post:saved' => 'تم حفظ البريد بنجاح', 
-	 'ossn:wall:post:save:error' => 'لا يمكن حفظ البريد', 
+	 'ossn:wall:post:save:error' => 'لا يمكن حفظ البريد', 
+    'ossn:wall:tag:member' => 'عضو العلامة',
 ));
