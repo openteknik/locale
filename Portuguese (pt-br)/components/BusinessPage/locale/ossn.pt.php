@@ -51,4 +51,19 @@ ossn_register_languages('pt', array(
     'bpage:website:invalid' => 'URL do site inválida. Deve ser parecido com: https://seusite.com',
     'bpage:username:note' => 'Escolha seu nome de usuário com sabedoria! Você só poderá defini-lo uma vez, e não poderá ser alterado posteriormente. Depois de escolhido, você sempre poderá visitar sua página em: %s',
 
+
+    // --- Mssing translation 1785518485 ---
+    'bpage:generaldetails' => 'Detalhes Gerais',
+    'bpage:username' => 'Nome de usuário',
+    'bpage:viewpage' => 'Ver página',
+    'bpage:edit:note' => 'Gerencie e atualize os detalhes, segurança e propriedade da sua página comercial.',
+    'bpage:verified' => 'Verificação',
+    'bpage:verify' => 'Verificar página',
+    'bpage:unverify' => 'Cancelar verificação da página',
+    'bpage:verified:status:verified' => 'Esta página está verificada no momento.',
+    'bpage:verified:status:unverified' => 'Esta página não foi verificada.',
+    'bpage:verified:note:verified' => 'Um emblema azul está visível no título da página para marcar sua autenticidade.',
+    'bpage:verified:note:unverified' => 'A concessão da verificação exibirá uma marca de seleção azul ao lado do nome da página.',
+    'bpage:verified:desc:unverify' => 'Como administrador, você pode revogar o selo de verificação se esta página não atender mais aos seus critérios.',
+    'bpage:verified:desc:verify' => 'A verificação desta página comercial confirma que se trata de uma conta oficial que representa uma marca legítima ou figura pública.',
 ));

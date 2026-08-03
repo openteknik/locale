@@ -49,4 +49,19 @@ ossn_register_languages('ar', array(
     'bpage:select:friends' => 'حدد صديق',
     'bpage:website:invalid' => 'عنوان URL لموقع الويب غير صالح. ينبغي أن يبدو مثل: https://yourwebsite.com',
     'bpage:username:note' => 'اختر اسم المستخدم الخاص بك بحكمة! ستتمكن من ضبطه مرة واحدة فقط، ولا يمكن تغييره لاحقًا. بعد الاختيار، يمكنك دائمًا زيارة صفحتك على: %s',
+
+    // --- Mssing translation 1785444239 ---
+    'bpage:generaldetails' => 'تفاصيل عامة',
+    'bpage:username' => 'اسم المستخدم',
+    'bpage:viewpage' => 'عرض الصفحة',
+    'bpage:edit:note' => 'إدارة وتحديث تفاصيل صفحة عملك والأمان والملكية.',
+    'bpage:verified' => 'تَحَقّق',
+    'bpage:verify' => 'التحقق من الصفحة',
+    'bpage:unverify' => 'إلغاء التحقق من الصفحة',
+    'bpage:verified:status:verified' => 'تم التحقق من هذه الصفحة حاليا.',
+    'bpage:verified:status:unverified' => 'لم يتم التحقق من هذه الصفحة.',
+    'bpage:verified:note:verified' => 'تظهر شارة زرقاء على عنوان الصفحة للإشارة إلى صحتها.',
+    'bpage:verified:note:unverified' => 'سيؤدي منح التحقق إلى عرض شارة علامة اختيار زرقاء بجوار اسم الصفحة.',
+    'bpage:verified:desc:unverify' => 'باعتبارك مسؤولاً، يمكنك إلغاء شارة التحقق إذا لم تعد هذه الصفحة تلبي معاييرك.',
+    'bpage:verified:desc:verify' => 'يؤكد التحقق من صفحة الأعمال هذه على أنها حساب رسمي يمثل علامة تجارية شرعية أو شخصية عامة.',
 ));

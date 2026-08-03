@@ -23,4 +23,8 @@ ossn_register_languages('ar', array(
 	 'post:shared:marketplace:product' => 'مشاركة منتج', 
 	 'post:shared:from:group' => 'تم مشاركتها في وظيفة من مجموعة', 
 	 'post:shared:from:businesspage' => 'مشاركة وظيفة من صفحة', 
+
+    // --- Mssing translation 1785444243 ---
+    'share:stat:shares' => '%s <span>مشاركات</span>',
+    'share:stat:share' => '%s <span>مشاركة</span>',
 ));

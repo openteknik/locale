@@ -25,4 +25,8 @@ ossn_register_languages('pt', array(
     'post:shared:from:group' => 'Compartilhou uma publicação de um grupo',
     'post:shared:from:businesspage' => 'Compartilhou uma publicação de uma página',
 
+
+    // --- Mssing translation 1785518494 ---
+    'share:stat:shares' => '%s <span>compartilhamentos</span>',
+    'share:stat:share' => '%s <span>compartilhar</span>',
 ));
