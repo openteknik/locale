@@ -1,0 +1,70 @@
+<?php
+/**
+ * Open Source Social Network
+ *
+ * @package Open Source Social Network
+ * @author    OSSN Core Team <info@openteknik.com>
+ * @copyright (C) OpenTeknik LLC
+ * @license   OPENTEKNIK  LLC, COMMERCIAL LICENSE, COMMERCIAL LICENSE https://www.openteknik.com/license/commercial-license-v1
+ * @link      https://www.opensource-socialnetwork.org/
+ */
+$el = array(
+	'bpage' => 'Επαγγελματική σελίδα',
+	'bpage:cover:err1:detail' => 'Η εικόνα εξωφύλλου πρέπει να είναι τουλάχιστον %s x %s ή μεγαλύτερη.',
+	'bpage:name' => 'Όνομα σελίδας',
+	'bpage:desc' => 'Περιγραφή',
+	'bpage:phone' => 'Τηλέφωνο',
+	'bpage:website' => 'Ιστότοπος',
+	'bpage:address' => 'Διεύθυνση',
+	'bpage:type' => 'Τύπος σελίδας',
+	'bpage:change:photo' => 'Αλλαγή φωτογραφίας',
+	'bpage:reposition' => 'Επανατοποθέτηση',
+	'bpage:save:position' => 'Αποθήκευση θέσης',
+	'bpage:change:cover' => 'Αλλαγή εξωφύλλου',
+	'bpage:cat:business' => 'Επιχείρηση',
+	'bpage:cat:brand' => 'Επωνυμία',
+	'bpage:cat:product' => 'Προϊόν',
+	'bpage:cat:artist' => 'Καλλιτέχνης',
+	'bpage:cat:public:figure' => 'Δημόσιο πρόσωπο',
+	'bpage:cat:entertainment' => 'Ψυχαγωγία',
+	'bpage:cat:cause' => 'Σκοπός',
+	'bpage:cat:community' => 'Κοινότητα',
+	'bpage:cat:org' => 'Οργανισμός',
+	'bpage:edited' => 'Η σελίδα επεξεργάστηκε',
+	'bpage:edit:failed' => 'Δεν είναι δυνατή η επεξεργασία της σελίδας',
+	'bpage:deleted' => 'Η σελίδα διαγράφηκε',
+	'bpage:delete:failed' => 'Δεν είναι δυνατή η διαγραφή της σελίδας',
+	'bpage:edit' => 'Επεξεργασία σελίδας',
+	'bpage:delete' => 'Διαγραφή σελίδας',
+	'bpage:list' => 'Όλες οι σελίδες',
+	'bpage:add' => 'Δημιουργία νέας σελίδας',
+	'bpage:cover:upload:error' => 'Δεν είναι δυνατή η προσθήκη εξωφύλλου',
+	'ossn:notifications:comments:post:businesspage:wall' => 'Ο/Η %s σχολίασε την ανάρτηση της σελίδας σας',
+	'ossn:notifications:like:post:businesspage:wall' => 'Στον/Στην %s αρέσει η ανάρτηση της σελίδας σας',
+	'bpage:fileds:required' => 'Βεβαιωθείτε ότι έχετε εισαγάγει όνομα, περιγραφή και κατηγορία',
+	'bpage:added' => 'Η σελίδα δημιουργήθηκε',
+	'bpage:likedpages' => 'Σελίδες που σας αρέσουν',
+	'bpage:mypages' => 'Οι σελίδες μου',
+	'bpage:likes' => '%s «μου αρέσει»',
+	'bpage:about' => 'Σχετικά',
+	'bpage:delete:warning' => 'Η διαγραφή θα αφαιρέσει οριστικά όλο το περιεχόμενό της, συμπεριλαμβανομένων των σχετικών αναρτήσεων, σχολίων, πολυμέσων και ρυθμίσεων. Η ενέργεια αυτή δεν αναιρείται και τα δεδομένα δεν μπορούν να ανακτηθούν μετά τη διαγραφή.',
+	'bpage:ownership' => 'Αλλαγή ιδιοκτησίας!',
+	'bpage:ownership:warning' => 'Μπορείτε να μεταβιβάσετε την ιδιοκτησία της σελίδας σας σε άλλον χρήστη, αλλά ο χρήστης πρέπει να είναι φίλος σας. Μόλις μεταβιβαστεί η ιδιοκτησία, δεν μπορεί να αναιρεθεί, εκτός αν ο φίλος σας τη μεταβιβάσει ξανά σε εσάς.',
+	'bpage:select:friends' => 'Επιλογή φίλου',
+	'bpage:generaldetails' => 'Γενικά στοιχεία',
+	'bpage:username' => 'Όνομα χρήστη',
+	'bpage:viewpage' => 'Προβολή σελίδας',
+	'bpage:edit:note' => 'Διαχειριστείτε και ενημερώστε τα στοιχεία, την ασφάλεια και την ιδιοκτησία της επαγγελματικής σας σελίδας.',
+	'bpage:website:invalid' => 'Μη έγκυρη διεύθυνση ιστότοπου. Θα πρέπει να μοιάζει με: https://yourwebsite.com',
+	'bpage:username:note' => 'Επιλέξτε προσεκτικά το όνομα χρήστη! Μπορείτε να το ορίσετε μόνο μία φορά και δεν μπορεί να αλλάξει αργότερα. Αφού το επιλέξετε, μπορείτε πάντα να επισκέπτεστε τη σελίδα σας στη διεύθυνση: %s',
+	'bpage:verified' => 'Επαλήθευση',
+	'bpage:verify' => 'Επαλήθευση σελίδας',
+	'bpage:unverify' => 'Κατάργηση επαλήθευσης σελίδας',
+	'bpage:verified:status:verified' => 'Αυτή η σελίδα είναι επαληθευμένη.',
+	'bpage:verified:status:unverified' => 'Αυτή η σελίδα δεν είναι επαληθευμένη.',
+	'bpage:verified:note:verified' => 'Ένα μπλε σήμα εμφανίζεται στον τίτλο της σελίδας για να επισημάνει τη γνησιότητά της.',
+	'bpage:verified:note:unverified' => 'Η χορήγηση επαλήθευσης θα εμφανίσει ένα μπλε σήμα ελέγχου δίπλα στο όνομα της σελίδας.',
+	'bpage:verified:desc:unverify' => 'Ως διαχειριστής, μπορείτε να ανακαλέσετε το σήμα επαλήθευσης αν αυτή η σελίδα δεν πληροί πλέον τα κριτήριά σας.',
+	'bpage:verified:desc:verify' => 'Η επαλήθευση αυτής της επαγγελματικής σελίδας επιβεβαιώνει ότι πρόκειται για επίσημο λογαριασμό που εκπροσωπεί μια νόμιμη επωνυμία ή δημόσιο πρόσωπο.',
+);
+ossn_register_languages('el', $el);
