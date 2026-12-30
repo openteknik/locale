@@ -1,27 +1,35 @@
 <?php
 /**
-* Translated locale
-* ossn.es.php
-**/
-
-ossn_register_languages('es', array(
-	 'ossnwall' => 'OsnWall', 
-	 'post:created' => '¡Se ha creado con éxito', 
-	 'post:create:error' => '¡No se puede crear correo Vuelva a intentarlo más tarde.', 
-	 'post' => 'Post', 
-	 'enter:location' => 'Especifique la ubicación', 
-	 'tag:friends' => 'Tag Friends', 
-	 'wall:post:container' => '¿Qué hay en tu mente?', 
-	 'post:view' => 'Vista posterior', 
-	 'ossn:post:delete' => 'Suprimir', 
-	 'post:delete:fail' => 'No se puede suprimir el correo Vuelva a intentarlo más tarde.', 
-	 'post:delete:success' => 'Se ha suprimido correctamente.', 
-	 'post:select:privacy' => 'Seleccione la privacidad para el puesto de pared', 
-	 'ossn:wall:settings:save:error' => 'No se pueden guardar los valores Vuelva a intentarlo más tarde.', 
-	 'ossn:wall:settings:saved' => '¡Configuración guardada!', 
-	 'ossn:wall:admin:notice' => 'Página de inicio', 
-	 'ossn:wall:allsite:posts' => 'Todos los puestos del sitio', 
-	 'ossn:wall:friends:posts' => 'Sólo mensajes de amigos', 
-	 'ossn:wall:post:saved' => 'Correo guardado satisfactoriamente', 
-	 'ossn:wall:post:save:error' => 'No se puede guardar el correo', 
-));
+ * Open Source Social Network
+ *
+ * Translated by Zaturnay - https://zaturnay.com.ve
+ *
+ * @package   Open Source Social Network
+ * @author    Open Source Social Network Core Team <info@openteknik.com>
+ * @copyright (C) OpenTeknik LLC
+ * @license   Open Source Social Network License (OSSN LICENSE)  http://www.opensource-socialnetwork.org/licence
+ * @link      https://www.opensource-socialnetwork.org/
+ */
+$es = array(
+		'ossnwall'                      => 'OssnWall',
+		'post:created'                  => '¡Publicación creada correctamente!',
+		'post:create:error'             => '¡No se puede crear una publicación! Por favor, inténtelo de nuevo más tarde.',
+		'post'                          => 'Publicar',
+		'enter:location'                => 'Ingresar la Ubicación',
+		'tag:friends'                   => 'Etiquetar Amigos',
+		'wall:post:container'           => '¿Qué tienes en mente?',
+		'post:view'                     => 'Ver Publicación',
+		'ossn:post:delete'              => 'Borrar',
+		'post:delete:fail'              => '¡No se puede eliminar la publicación! Por favor, inténtelo de nuevo más tarde.',
+		'post:delete:success'           => '¡Publicación eliminada correctamente!',
+		'post:select:privacy'           => 'Por favor, seleccione la privacidad de la publicación en el muro',
+		'ossn:wall:settings:save:error' => '¡No se puede guardar la configuración! Por favor, inténtelo de nuevo más tarde.',
+		'ossn:wall:settings:saved'      => '¡Ajustes guardados!',
+		'ossn:wall:admin:notice'        => 'Página de Inicio',
+		'ossn:wall:allsite:posts'       => 'Todas las publicaciones del sitio',
+		'ossn:wall:friends:posts'       => 'Solo publicaciones de amigos',
+		'ossn:wall:post:saved'          => 'Publicación guardada correctamente',
+		'ossn:wall:post:save:error'     => 'No se puede guardar la publicación',
+		'ossn:wall:tag:member'          => 'Miembro de la etiqueta',
+);
+ossn_register_languages('es', $es);

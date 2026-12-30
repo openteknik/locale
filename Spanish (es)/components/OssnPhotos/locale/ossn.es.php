@@ -1,27 +1,42 @@
 <?php
 /**
-* Translated locale
-* ossn.es.php
-**/
+ * Open Source Social Network
+ *
+ * Translated by Zaturnay - https://zaturnay.com.ve
+ *
+ * @package   Open Source Social Network (OSSN)
+ * @author    OSSN Core Team <info@openteknik.com>
+ * @copyright (C) OpenTeknik LLC
+ * @license   Open Source Social Network License (OSSN LICENSE)  http://www.opensource-socialnetwork.org/licence
+ * @link      https://www.opensource-socialnetwork.org/
+ */
 
-ossn_register_languages('es', array(
-	 'album:name' => 'Nombre del álbum', 
-	 'add:album' => 'Añadir álbum', 
-	 'photo:select' => 'Seleccione Foto', 
-	 'no:albums' => 'Sin álbumes', 
-	 'no:photos' => 'Sin fotos', 
-	 'back:to:album' => 'Volver al álbum', 
-	 'photo:albums' => 'Álbumes de fotos', 
-	 'photo:deleted:success' => '¡Foto eliminada con éxito!', 
-	 'photo:delete:error' => 'No se puede suprimir la foto Vuelva a intentarlo más tarde.', 
-	 'photos' => 'Fotos', 
-	 'back' => 'Volver', 
-	 'add:photos' => 'Añadir fotos', 
-	 'delete:photo' => 'Borrar foto', 
-	 'covers' => 'Cubiertas', 
-	 'cover:view' => 'Vista de portada', 
-	 'profile:covers' => 'Perfiles de perfil', 
-	 'delete:album' => 'Eliminar álbum', 
-	 'photo:album:deleted' => 'Álbum de fotos eliminado con éxito', 
-	 'photo:album:delete:error' => 'No se puede eliminar el álbum de fotos', 
-));
+$es = array(
+    'album:name' => 'Nombre del Álbum',
+    'add:album' => 'Añadir Álbum',
+    'photo:select' => 'Seleccionar Foto',
+    'no:albums' => 'Sin Álbumes',
+    'no:photos' => 'Sin Fotos',
+    'back:to:album' => 'Volver al Álbum',
+    'photo:albums' => 'Álbumes de Fotos',
+	
+    'photo:deleted:success' => '¡La foto se ha eliminado correctamente!',
+    'photo:delete:error' => '¡No se puede eliminar la foto! Por favor, inténtelo de nuevo más tarde.',
+	
+    'photos' => 'Fotos',
+    'back' => 'Atrás',
+    'add:photos' => 'Agregar fotos',
+    'delete:photo' => 'Borrar foto',
+	
+    'covers' => 'Portadas',
+    'cover:view' => 'Ver Portada',
+    'profile:covers' => 'Portadas de Perfil',
+	'delete:album' => 'Eliminar Álbum',
+	
+	'photo:album:deleted' => 'Álbum de fotos eliminado correctamente',
+	'photo:album:delete:error' => 'No se puede eliminar el álbum de fotos',
+	
+	'ossn:notifications:comments:object:ossn:album' => '%s comentó tu álbum de fotos %s',
+	'ossn:notifications:like:object:ossn:album' => 'A %s le gustaron tus fotos en un álbum %s',
+);
+ossn_register_languages('es', $es); 

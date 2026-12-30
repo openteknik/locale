@@ -1,9 +1,8 @@
 <?php
 /**
-* Translated locale
-* ossn.es.php
-**/
-
+ * Open Source Social Network
+ * @license    Open Source Social Network License (OSSN LICENSE)  http://www.opensource-socialnetwork.org/licence
+ */
 ossn_register_languages('es', array(
-	 'com:rememberlogin:keep:login' => 'Keep me logged in', 
+	'com:rememberlogin:keep:login' => 'Mantener sesión iniciada',
 ));

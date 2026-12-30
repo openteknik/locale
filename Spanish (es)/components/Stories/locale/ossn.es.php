@@ -1,16 +1,40 @@
 <?php
 /**
-* Translated locale
-* ossn.es.php
-**/
-
+ * Open Source Social Network
+ * @license    Open Source Social Network License (OSSN LICENSE)  http://www.opensource-socialnetwork.org/licence
+ */
 ossn_register_languages('es', array(
-	 'stories' => 'Cuentos', 
-	 'stories:title' => 'Título (Opcional)', 
-	 'stories:story:add' => 'Añadir historia', 
-	 'stories:added' => 'Las historias se han guardado', 
-	 'stories:add:failed' => 'Las historias no se pueden añadir al sistema', 
-	 'stories:deleted:status' => 'El estado se ha suprimido', 
-	 'stories:delete:failed' => 'Las historias no se pueden suprimir', 
-	 'stories:cron' => 'Solicite a su proveedor de alojamiento que añada el siguiente trabajo cron para su cuenta de hospedaje. Esto eliminará las historias antiguas', 
+	'stories' => 'Cuentos',
+	'stories:title' => 'Título (Opcional)',
+	'stories:story:add' => 'Añadir historia',
+	'stories:added' => 'Las historias se han guardado',
+	'stories:add:failed' => 'Las historias no se pueden añadir al sistema',
+	'stories:deleted:status' => 'El estado se ha suprimido',
+	'stories:delete:failed' => 'Las historias no se pueden suprimir',
+	'stories:cron' => 'Solicite a su proveedor de alojamiento que añada el siguiente trabajo cron para su cuenta de hospedaje. Esto eliminará las historias antiguas',
+	'stories:type:photos' => 'Crear una historia con foto',
+	'stories:type:video' => 'Crear una historia con video',
+	'stories:video:select' => 'Seleccionar Video',
+	'stories:photos:select' => 'Seleccionar fotos',
+	'stories:create' => 'Crear una historia',
+	'stories:title:placeholder' => 'Agrega un título a tu historia...',
+	'stories:ffmpeg:path:empty' => '¡La ruta no puede estar vacía!',
+	'stories:ffmpeg:path:saved' => 'Configuración se ha guardado!',
+	'stories:ffmpeg:path:save:error' => '¡No se puede guardar la configuración!',
+	'stories:cron:title' => 'Motor automatizado de tareas Cron',
+	'stories:cron:click_copy' => 'Haz clic dentro del bloque del campo para seleccionar la cadena completa del comando.',
+	'stories:ffmpeg:title' => 'Configuración de procesamiento de video (FFmpeg)',
+	'stories:ffmpeg:path_label' => 'Ruta absoluta del binario en el disco',
+	'stories:ffmpeg:path_help' => 'Proporciona la ubicación exacta del directorio que apunta al binario ejecutable de tu servidor (por ejemplo, /usr/bin/ffmpeg).',
+	'stories:ffmpeg:not_found' => 'Binary archivo path no encontrado or unreachable by system shell contexts.',
+	'stories:ffmpeg:active' => '¡Detalles de FFmpeg!',
+	'stories:ffmpeg:execution_failed' => 'La ruta de destino existe, pero la ejecución del binario generó errores de seguimiento.',
+	'stories:type:text' => 'Crear una historia de texto',
+	'stories:text:placeholder' => 'Empieza a escribir tu historia...',
+	'stories:text:background' => 'Seleccionar Background',
+	'stories:video:process:error' => 'Las subidas de video no están disponibles en este momento. Vuelve a intentarlo más tarde o contacta al administrador del sitio para obtener ayuda.',
+	'stories:noviewers' => '¡Aún no hay espectadores!',
+	'stories:viewers' => 'Espectadores',
+	'stories:please:wait' => 'Por favor wait ...',
+	'stories:selected' => 'item(s) seleccionado',
 ));

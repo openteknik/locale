@@ -1,10 +1,9 @@
 <?php
 /**
-* Translated locale
-* ossn.es.php
-**/
-
+ * Open Source Social Network
+ * @license    Open Source Social Network License (OSSN LICENSE)  http://www.opensource-socialnetwork.org/licence
+ */
 ossn_register_languages('es', array(
-	 'hashtag:trending' => 'Tendencia', 
-	 'hashtag:counter' => '%s postes de pared', 
+	'hashtag:trending' => 'Tendencia',
+	'hashtag:counter' => '%s postes de pared',
 ));
